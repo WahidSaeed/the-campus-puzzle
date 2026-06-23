@@ -1,0 +1,1328 @@
+{
+  "rooms": [
+    {
+      "room_id": "D003",
+      "capacity": 46,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D004",
+      "capacity": 77,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D005",
+      "capacity": 34,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D104",
+      "capacity": 36,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D105_PCLab",
+      "capacity": 31,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D207",
+      "capacity": 22,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D208",
+      "capacity": 41,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D303",
+      "capacity": 37,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D304",
+      "capacity": 53,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "D305",
+      "capacity": 42,
+      "campus": "Berlin",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "P003",
+      "capacity": 35,
+      "campus": "Potsdam",
+      "dedicated_university": "UE"
+    },
+    {
+      "room_id": "P006",
+      "capacity": 50,
+      "campus": "Potsdam",
+      "dedicated_university": "GISMA/UE"
+    },
+    {
+      "room_id": "P007",
+      "capacity": 36,
+      "campus": "Potsdam",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "P008",
+      "capacity": 36,
+      "campus": "Potsdam",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "P009",
+      "capacity": 23,
+      "campus": "Potsdam",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "P010",
+      "capacity": 34,
+      "campus": "Potsdam",
+      "dedicated_university": "GISMA"
+    },
+    {
+      "room_id": "P011",
+      "capacity": 30,
+      "campus": "Potsdam",
+      "dedicated_university": "UE"
+    },
+    {
+      "room_id": "P012",
+      "capacity": 36,
+      "campus": "Potsdam",
+      "dedicated_university": "UE"
+    },
+    {
+      "room_id": "P_Auditorium",
+      "capacity": 60,
+      "campus": "Potsdam",
+      "dedicated_university": "UE"
+    },
+    {
+      "room_id": "P_MacPool",
+      "capacity": 25,
+      "campus": "Potsdam",
+      "dedicated_university": "GISMA"
+    }
+  ],
+  "classes": [
+    {
+      "class_id": "C001",
+      "name": "Programming in Python",
+      "enrolled_students": 58,
+      "professor_id": "PROF-04"
+    },
+    {
+      "class_id": "C002",
+      "name": "Business Mathematics",
+      "enrolled_students": 87,
+      "professor_id": "PROF-15"
+    },
+    {
+      "class_id": "C003",
+      "name": "Digital Logic and Computer Architecture",
+      "enrolled_students": 33,
+      "professor_id": "PROF-08"
+    },
+    {
+      "class_id": "C004",
+      "name": "Academic Writing and Research Skills",
+      "enrolled_students": 26,
+      "professor_id": "PROF-04"
+    },
+    {
+      "class_id": "C005",
+      "name": "Data Structures and Algorithms",
+      "enrolled_students": 61,
+      "professor_id": "PROF-18"
+    },
+    {
+      "class_id": "C006",
+      "name": "Database Management Systems",
+      "enrolled_students": 23,
+      "professor_id": "PROF-14"
+    },
+    {
+      "class_id": "C007",
+      "name": "Computer Networks and Security",
+      "enrolled_students": 20,
+      "professor_id": "PROF-01"
+    },
+    {
+      "class_id": "C008",
+      "name": "Statistics for Data Science",
+      "enrolled_students": 85,
+      "professor_id": "PROF-07"
+    },
+    {
+      "class_id": "C009",
+      "name": "Design and Analysis of Algorithms",
+      "enrolled_students": 32,
+      "professor_id": "PROF-17"
+    },
+    {
+      "class_id": "C010",
+      "name": "Operating Systems and Virtualization",
+      "enrolled_students": 56,
+      "professor_id": "PROF-01"
+    },
+    {
+      "class_id": "C011",
+      "name": "Software Engineering and Development",
+      "enrolled_students": 53,
+      "professor_id": "PROF-07"
+    },
+    {
+      "class_id": "C012",
+      "name": "Foundations of AI and Machine Learning",
+      "enrolled_students": 63,
+      "professor_id": "PROF-18"
+    },
+    {
+      "class_id": "C013",
+      "name": "Mastering Business Management (M501)",
+      "enrolled_students": 44,
+      "professor_id": "PROF-03"
+    },
+    {
+      "class_id": "C014",
+      "name": "Managerial Economics",
+      "enrolled_students": 46,
+      "professor_id": "PROF-09"
+    },
+    {
+      "class_id": "C015",
+      "name": "International Marketing Management",
+      "enrolled_students": 69,
+      "professor_id": "PROF-01"
+    },
+    {
+      "class_id": "C016",
+      "name": "Financial and Management Accounting",
+      "enrolled_students": 66,
+      "professor_id": "PROF-06"
+    },
+    {
+      "class_id": "C017",
+      "name": "Leadership and Organisational Behaviour",
+      "enrolled_students": 62,
+      "professor_id": "PROF-14"
+    },
+    {
+      "class_id": "C018",
+      "name": "Strategic Management and Innovation",
+      "enrolled_students": 39,
+      "professor_id": "PROF-10"
+    },
+    {
+      "class_id": "C019",
+      "name": "Business Intelligence and Analytics",
+      "enrolled_students": 27,
+      "professor_id": "PROF-07"
+    },
+    {
+      "class_id": "C020",
+      "name": "Supply Chain and Operations Management",
+      "enrolled_students": 66,
+      "professor_id": "PROF-09"
+    },
+    {
+      "class_id": "C021",
+      "name": "Innovation and Entrepreneurship",
+      "enrolled_students": 24,
+      "professor_id": "PROF-12"
+    },
+    {
+      "class_id": "C022",
+      "name": "Ethics and Governance in a Digital Society",
+      "enrolled_students": 80,
+      "professor_id": "PROF-04"
+    },
+    {
+      "class_id": "C023",
+      "name": "Cloud Computing Infrastructures",
+      "enrolled_students": 40,
+      "professor_id": "PROF-03"
+    }
+  ],
+  "student_groups": [
+    {
+      "group_id": "CS-Y1",
+      "class_ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C004"
+      ]
+    },
+    {
+      "group_id": "CS-Y2",
+      "class_ids": [
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C023"
+      ]
+    },
+    {
+      "group_id": "CS-Y3",
+      "class_ids": [
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C022",
+        "C023"
+      ]
+    },
+    {
+      "group_id": "BA-Y1",
+      "class_ids": [
+        "C002",
+        "C004",
+        "C013",
+        "C014"
+      ]
+    },
+    {
+      "group_id": "BA-Y2",
+      "class_ids": [
+        "C008",
+        "C015",
+        "C016",
+        "C017",
+        "C019"
+      ]
+    },
+    {
+      "group_id": "BA-Y3",
+      "class_ids": [
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022"
+      ]
+    }
+  ],
+  "time_slots": [
+    "Mon-09:00-12:00",
+    "Mon-12:00-15:00",
+    "Mon-15:00-18:00",
+    "Tue-09:00-12:00",
+    "Tue-12:00-15:00",
+    "Tue-15:00-18:00",
+    "Wed-09:00-12:00",
+    "Wed-12:00-15:00",
+    "Wed-15:00-18:00",
+    "Thu-09:00-12:00",
+    "Thu-12:00-15:00",
+    "Thu-15:00-18:00",
+    "Fri-09:00-12:00",
+    "Fri-12:00-15:00",
+    "Fri-15:00-18:00"
+  ],
+  "professors": {
+    "PROF-01": {
+      "name": "Faculty 01",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-03": {
+      "name": "Faculty 03",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-04": {
+      "name": "Alexander",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Mon-12:00-15:00"
+      ]
+    },
+    "PROF-06": {
+      "name": "Faculty 06",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-07": {
+      "name": "Faculty 07",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-08": {
+      "name": "Faculty 08",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-09": {
+      "name": "Faculty 09",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-10": {
+      "name": "Faculty 10",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-12": {
+      "name": "Faculty 12",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-14": {
+      "name": "Reza",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Mon-09:00-12:00",
+        "Thu-09:00-12:00"
+      ]
+    },
+    "PROF-15": {
+      "name": "Samuel",
+      "type": "freelance",
+      "available_slots": [
+        "Thu-12:00-15:00",
+        "Tue-09:00-12:00"
+      ]
+    },
+    "PROF-17": {
+      "name": "Faculty 17",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-18": {
+      "name": "Faculty 18",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-19": {
+      "name": "Yasmin",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-09:00-12:00",
+        "Tue-09:00-12:00"
+      ]
+    },
+    "PROF-20": {
+      "name": "Leila",
+      "type": "freelance",
+      "available_slots": [
+        "Tue-12:00-15:00",
+        "Wed-09:00-12:00"
+      ]
+    },
+    "PROF-21": {
+      "name": "Farid",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-22": {
+      "name": "Jonathan",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Thu-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-23": {
+      "name": "Marcel",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-12:00-15:00",
+        "Thu-09:00-12:00"
+      ]
+    },
+    "PROF-24": {
+      "name": "Elena",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-12:00-15:00",
+        "Tue-15:00-18:00"
+      ]
+    },
+    "PROF-25": {
+      "name": "Michael Brown",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-09:00-12:00",
+        "Thu-09:00-12:00"
+      ]
+    },
+    "PROF-26": {
+      "name": "Omar",
+      "type": "freelance",
+      "available_slots": [
+        "Thu-12:00-15:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-27": {
+      "name": "Samira",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Tue-15:00-18:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-28": {
+      "name": "David",
+      "type": "freelance",
+      "available_slots": [
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00"
+      ]
+    },
+    "PROF-29": {
+      "name": "Karim",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Thu-15:00-18:00"
+      ]
+    },
+    "PROF-30": {
+      "name": "Hassan",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-12:00-15:00",
+        "Thu-09:00-12:00"
+      ]
+    },
+    "PROF-31": {
+      "name": "Lina",
+      "type": "freelance",
+      "available_slots": [
+        "Tue-15:00-18:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-32": {
+      "name": "Naomi",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-12:00-15:00",
+        "Thu-09:00-12:00",
+        "Tue-12:00-15:00"
+      ]
+    },
+    "PROF-33": {
+      "name": "James",
+      "type": "freelance",
+      "available_slots": [
+        "Wed-09:00-12:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-34": {
+      "name": "Andreas",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Tue-15:00-18:00"
+      ]
+    },
+    "PROF-35": {
+      "name": "Charlotte Green",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-15:00-18:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-36": {
+      "name": "Thomas",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Thu-12:00-15:00"
+      ]
+    },
+    "PROF-37": {
+      "name": "Rajesh",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-15:00-18:00",
+        "Thu-15:00-18:00",
+        "Tue-15:00-18:00"
+      ]
+    },
+    "PROF-38": {
+      "name": "Stefan Müller",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Thu-09:00-12:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-39": {
+      "name": "Lukas",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Mon-12:00-15:00"
+      ]
+    },
+    "PROF-40": {
+      "name": "Vikram",
+      "type": "freelance",
+      "available_slots": [
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-41": {
+      "name": "Andreas Keller",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-09:00-12:00",
+        "Thu-15:00-18:00"
+      ]
+    },
+    "PROF-42": {
+      "name": "Nikos",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00"
+      ]
+    },
+    "PROF-43": {
+      "name": "Hossein Rahimi",
+      "type": "freelance",
+      "available_slots": [
+        "Thu-15:00-18:00",
+        "Tue-12:00-15:00",
+        "Wed-09:00-12:00"
+      ]
+    },
+    "PROF-44": {
+      "name": "Parisa",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-09:00-12:00",
+        "Tue-15:00-18:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-45": {
+      "name": "Sophia",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-12:00-15:00",
+        "Thu-09:00-12:00"
+      ]
+    },
+    "PROF-46": {
+      "name": "Hamid",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Mon-09:00-12:00",
+        "Tue-09:00-12:00"
+      ]
+    },
+    "PROF-47": {
+      "name": "Kaveh",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-15:00-18:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00"
+      ]
+    },
+    "PROF-48": {
+      "name": "Arash",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-49": {
+      "name": "Farhad",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-15:00-18:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-50": {
+      "name": "Matthias",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-15:00-18:00",
+        "Tue-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-51": {
+      "name": "Bilal",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Tue-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-52": {
+      "name": "Anil",
+      "type": "freelance",
+      "available_slots": [
+        "Thu-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00"
+      ]
+    },
+    "PROF-53": {
+      "name": "Shirin",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00"
+      ]
+    },
+    "PROF-54": {
+      "name": "Minh",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-15:00-18:00",
+        "Tue-09:00-12:00"
+      ]
+    },
+    "PROF-55": {
+      "name": "Patricia",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-09:00-12:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-56": {
+      "name": "Laurent",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-15:00-18:00",
+        "Tue-12:00-15:00"
+      ]
+    },
+    "PROF-57": {
+      "name": "Mohammad Rezaei",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-15:00-18:00",
+        "Wed-09:00-12:00"
+      ]
+    },
+    "PROF-58": {
+      "name": "Rebecca",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Tue-15:00-18:00"
+      ]
+    },
+    "PROF-59": {
+      "name": "Laura",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Thu-15:00-18:00"
+      ]
+    },
+    "PROF-60": {
+      "name": "Ahmed Khan",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-61": {
+      "name": "Sabine",
+      "type": "freelance",
+      "available_slots": [
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Wed-09:00-12:00"
+      ]
+    },
+    "PROF-62": {
+      "name": "Kelvin",
+      "type": "freelance",
+      "available_slots": [
+        "Thu-12:00-15:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-63": {
+      "name": "Viktoria",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Tue-09:00-12:00"
+      ]
+    },
+    "PROF-64": {
+      "name": "Bao",
+      "type": "freelance",
+      "available_slots": [
+        "Mon-15:00-18:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-65": {
+      "name": "Ahmad",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-66": {
+      "name": "Alexandru",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-67": {
+      "name": "Ayman",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-68": {
+      "name": "Behrooz",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-69": {
+      "name": "Carsten",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-70": {
+      "name": "Daniel",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-71": {
+      "name": "Ghadeer",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-72": {
+      "name": "Gisela",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-73": {
+      "name": "Horam",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-74": {
+      "name": "Malte",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Wed-09:00-12:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-75": {
+      "name": "Mazhar",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-76": {
+      "name": "Mohammad Madhavi",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-77": {
+      "name": "Sami",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-78": {
+      "name": "Sara",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-79": {
+      "name": "Tanvir",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-80": {
+      "name": "Tilmann",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-81": {
+      "name": "Vahab",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-15:00-18:00"
+      ]
+    },
+    "PROF-82": {
+      "name": "Vally",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-09:00-12:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00"
+      ]
+    },
+    "PROF-83": {
+      "name": "Varun",
+      "type": "internal",
+      "available_slots": [
+        "Fri-09:00-12:00",
+        "Fri-12:00-15:00",
+        "Fri-15:00-18:00",
+        "Mon-09:00-12:00",
+        "Mon-12:00-15:00",
+        "Mon-15:00-18:00",
+        "Thu-09:00-12:00",
+        "Thu-12:00-15:00",
+        "Thu-15:00-18:00",
+        "Tue-12:00-15:00",
+        "Tue-15:00-18:00",
+        "Wed-09:00-12:00",
+        "Wed-12:00-15:00",
+        "Wed-15:00-18:00"
+      ]
+    }
+  }
+}
