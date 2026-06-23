@@ -24,10 +24,6 @@ Python 3.
   optimizer.py                # Stage 3 — DP room allocation
   backtracker.py                # Stage 4 — backtracking + best-effort recovery
   main.py                        # runs all stages, prints the Conflict Report
-/tests
-  test_constraints.py    # validates hard constraints across every stage
-/scripts
-  generate_data.py        # builds constraints.json from source_data.json
 ```
 
 ## The Dataset
